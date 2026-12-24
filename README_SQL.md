@@ -49,7 +49,6 @@ MySQL 8.0 · MySQL Workbench · multi-table JOINs, GROUP BY/HAVING, CASE WHEN, s
 │   ├── 02_performance.sql
 │   ├── 03_orders_delivery.sql
 │   └── 04_inventory.sql
-├── docs/query_explanations.md
 └── README.md
 ```
 
